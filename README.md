@@ -62,3 +62,10 @@ a non-negative `int`; `bool` is rejected.
 - `predecessor(key) -> int | None`, `successor(key) -> int | None` — strict
   inequalities; out-of-universe keys are clamped into the universe first.
 - `len(tree)`, `bool(tree)`, `key in tree`, `iter(tree)` in ascending order.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
