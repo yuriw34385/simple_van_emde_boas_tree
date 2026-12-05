@@ -1,6 +1,6 @@
 [project]
 name = "simple-van-emde-boas-tree"
-version = "0.1.0"
+version = "0.1.1"
 description = "A bounded-integer ordered set with O(log log U) membership, insert, delete, predecessor and successor, where U = 2bits is the universe size."
 requires-python = ">=3.10"
 dependencies = []
